@@ -8,7 +8,7 @@ I am Jakub, a Computer Science in Engineering student @ AGH University of Krakow
 
 Projects I've worked on include:
  - [HTTP Server C version](https://github.com/Szafter12/http-server): Custom HTTP server built from scratch in C using POSIX API
- - [Cache Simulator C version](https://github.com/Szafter12/Cache-Lab-CSAPP): Cache simulator creating from scratch in C and some Cache optimalizations
+ - [LRU Cache Simulator C version](https://github.com/Szafter12/Cache-Lab-CSAPP): Cache simulator creating from scratch in C and some Cache optimalizations
  - [PaintTHAT](https://github.com/Szafter12/PaintTHAT): Drawing party game with a Kahoot-style shared screen experience.
 
 ---
